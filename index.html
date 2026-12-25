@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Homepage - Guangyu Zhao</title>
+  <meta name="description" content="Guangyu Zhao is a Ph.D. student at the School of Intelligence Science and Technology, Peking University, working on Embodied AI and Multi-Modal Models." />
+  <link rel="icon" type="image/png" href="assets/icons/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:wght@600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=20261226j" />
+  <script>
+    // Set the theme before first paint: stored choice, else the OS preference.
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (t !== 'dark' && t !== 'light') {
+        t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+</head>
+<body id="top">
+  <nav class="topnav" aria-label="Sections">
+    <div class="topnav__progress" aria-hidden="true"></div>
+    <div class="topnav__inner">
+      <a class="topnav__brand" href="#top">Guangyu Zhao</a>
+      <ul class="topnav__links">
+        <li><a href="#news">News</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#talks">Talks</a></li>
+        <li><a href="#experience">Internships</a></li>
+        <li><a href="#awards">Awards</a></li>
+        <li><a href="#education">Education</a></li>
+      </ul>
+      <button id="theme-toggle" class="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Dark mode" title="Toggle dark mode">
+        <span class="theme-toggle__knob" aria-hidden="true"></span>
+        <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 7a5 5 0 100 10 5 5 0 000-10zm0-5a1 1 0 011 1v2a1 1 0 11-2 0V3a1 1 0 011-1zm0 17a1 1 0 011 1v2a1 1 0 11-2 0v-2a1 1 0 011-1zM3 11h2a1 1 0 110 2H3a1 1 0 110-2zm16 0h2a1 1 0 110 2h-2a1 1 0 110-2zM5.64 4.22l1.42 1.42a1 1 0 11-1.41 1.41L4.22 5.64a1 1 0 011.42-1.42zm12.73 12.73l1.41 1.41a1 1 0 11-1.41 1.41l-1.42-1.41a1 1 0 011.42-1.41zM4.22 18.36l1.42-1.41a1 1 0 011.41 1.41l-1.41 1.41a1 1 0 11-1.42-1.41zM16.95 5.64l1.41-1.42a1 1 0 011.42 1.42l-1.41 1.41a1 1 0 11-1.42-1.41z"/></svg>
+        <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 12.79A9 9 0 1111.21 3a7 7 0 009.79 9.79z"/></svg>
+      </button>
+    </div>
+  </nav>
+  <main class="container">
+
+    <!-- ============================ HEADER ============================ -->
+    <header class="hero">
+      <div class="hero__photo">
+        <img src="assets/portrait.webp" alt="Portrait of Guangyu Zhao" />
+      </div>
+      <div class="hero__text">
+        <h1>Guangyu Zhao (<span lang="zh-CN">赵光宇</span>)</h1>
+        <p class="hero__role">
+          Ph.D. Student,
+          <span class="nowrap">School of Intelligence Science and Technology</span>
+          <br />
+          Peking University
+        </p>
+
+        <p class="hero__bio">
+          I am a third-year Ph.D. student at the School of Intelligence Science and Technology, Peking University,
+          advised by <a href="https://yiwuzhong.notion.site/homepage" target="_blank" rel="noopener">Yiwu Zhong</a>
+          and <a href="https://scholar.google.com/citations?user=KVzR1XEAAAAJ" target="_blank" rel="noopener">Yitao Liang</a>.
+          Previously, I obtained my B.E. degree from the
+          Department of Computer Science and Technology, Tsinghua University.
+          My research interests include <strong>Embodied AI</strong> and
+          <strong>Multi-Modal Models</strong>.
+        </p>
+
+        <ul class="hero__links">
+          <li>
+            <a href="mailto:zhaogy24@stu.pku.edu.cn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2zm0 4v10h16V8l-8 5L4 8zm16-2H4l8 5 8-5z"/></svg>
+              <span>Email</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://scholar.google.com/citations?user=8WSAVCsAAAAJ" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1L1 5l11 4 9.27-3.37V12h1.73V5L12 1zM5 9.18v4l7 3.82 7-3.82v-4l-7 3.82L5 9.18zm7 9.62a4 4 0 100-8 4 4 0 000 8z"/></svg>
+              <span>Google Scholar</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/guangyu-zhao" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.06-.02-2.07-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.21.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.94 0-1.31.47-2.39 1.24-3.23-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 016 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.92 1.24 3.23 0 4.62-2.81 5.64-5.49 5.93.43.37.81 1.1.81 2.22 0 1.6-.01 2.89-.01 3.28 0 .32.22.7.83.58A12 12 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              <span>GitHub</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/guangyu-zhao-14a440420/" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V8.98h3.42v1.57h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.29zM5.32 7.41a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.1 20.45H3.54V8.98H7.1v11.47zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+              <span>LinkedIn</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- ============================ SHOWREEL ============================ -->
+    <section class="reel" aria-label="Robot demos">
+      <a class="reel__item" href="https://pku-value-lab.github.io/MomentMem/" target="_blank" rel="noopener">
+        <video src="assets/videos/momentmem.mp4" poster="assets/videos/momentmem.webp" muted loop playsinline preload="none" aria-hidden="true"></video>
+        <span class="reel__cap">MomentMem</span>
+      </a>
+      <a class="reel__item" href="https://ego-steer.github.io/#/" target="_blank" rel="noopener">
+        <video src="assets/videos/egosteer.mp4" poster="assets/videos/egosteer.webp" muted loop playsinline preload="none" aria-hidden="true"></video>
+        <span class="reel__cap">EgoSteer</span>
+      </a>
+      <a class="reel__item" href="https://mahjong-robot-system.github.io/" target="_blank" rel="noopener">
+        <video src="assets/videos/mahjong.mp4" poster="assets/videos/mahjong.webp" muted loop playsinline preload="none" aria-hidden="true"></video>
+        <span class="reel__cap">Mahjong Robot</span>
+      </a>
+    </section>
+
+    <!-- ============================ NEWS ============================ -->
+    <section id="news" class="section">
+      <h2>🎉&nbsp;&nbsp;News</h2>
+      <ul class="news">
+        <li>
+          <span class="news__date">Dec 2026</span>
+          <span class="news__body">
+            2 papers are accepted to <strong>ICLR 2027</strong>.
+          </span>
+        </li>
+        <li>
+          <span class="news__date">May 2026</span>
+          <span class="news__body">
+            <a href="https://preference-goal-tuning.github.io/" target="_blank" rel="noopener"><em>PGT</em></a>
+            is accepted to <strong>ICML 2026</strong>.
+          </span>
+        </li>
+        <li>
+          <span class="news__date">Mar 2026</span>
+          <span class="news__body">
+            Our
+            <a href="https://mahjong-robot-system.github.io/" target="_blank" rel="noopener"><em>Mahjong Robot System</em></a>
+            wins the <strong>ModelScope EAI-100 Annual Top-10 Demo</strong>.
+          </span>
+        </li>
+        <li>
+          <span class="news__date">Feb 2026</span>
+          <span class="news__body">
+            <a href="https://abstaineqa.github.io/" target="_blank" rel="noopener"><em>AbstainEQA</em></a>
+            is accepted to <strong>CVPR 2026 (Highlight)</strong>.
+          </span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ====================== PUBLICATIONS AND MANUSCRIPTS ====================== -->
+    <section id="publications" class="section">
+      <h2>📑&nbsp;&nbsp;Publications and Manuscripts</h2>
+      <ol class="pubs">
+        <!-- MomentMem -->
+        <li class="pub">
+          <a class="pub__thumb" href="https://pku-value-lab.github.io/MomentMem/" target="_blank" rel="noopener">
+            <img src="assets/papers/momentmem.webp" alt="MomentMem overview (Figure 1)" loading="lazy" />
+            <video class="pub__hover-video" src="assets/videos/momentmem.mp4" poster="assets/videos/momentmem.webp" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+          </a>
+          <div class="pub__body">
+            <h3 class="pub__title">
+              <a href="https://pku-value-lab.github.io/MomentMem/" target="_blank" rel="noopener">
+                MomentMem: Memorizing Key Moments for Robot Manipulation
+              </a>
+            </h3>
+            <p class="pub__authors">
+              <strong>Guangyu Zhao<sup>*</sup></strong>, Yongchang Zhang<sup>*</sup>, Ruizhang Jiang<sup>*</sup>, Zhihong Yu, Yuhao Zhang, Tao Wu, Qimin Zhou, Kunsong Shi, Haoran Wen, Zeyu Zhang, Yin Li, Kun Zhan, Yiwu Zhong<sup>✉</sup>
+            </p>
+            <p class="pub__venue">
+              <span class="venue venue--review">Under review at CVPR 2027</span>
+            </p>
+            <p class="pub__links">
+              <a href="https://arxiv.org/abs/2611.26745" target="_blank" rel="noopener">arXiv</a>
+              <span class="dot">·</span>
+              <a href="https://pku-value-lab.github.io/MomentMem/" target="_blank" rel="noopener">Project</a>
+              <span class="dot">·</span>
+              <a href="https://github.com/PKU-VaLuE-Lab/MomentMem" target="_blank" rel="noopener">Code</a>
+              <span class="dot">·</span>
+              <button type="button" class="bib-toggle" aria-expanded="false">BibTeX</button>
+            </p>
+            <div class="bib" hidden>
+              <button type="button" class="bib__copy">Copy</button>
+              <pre><code>@article{momentmem,
+  title={MomentMem: Memorizing Key Moments for Robot Manipulation},
+  author={Zhao, Guangyu and Zhang, Yongchang and Jiang, Ruizhang and Yu, Zhihong and Zhang, Yuhao and Wu, Tao and Zhou, Qimin and Shi, Kunsong and Wen, Haoran and Zhang, Zeyu and Li, Yin and Zhan, Kun and Zhong, Yiwu},
+  journal={arXiv preprint arXiv:2611.26745},
+  year={2026}
+}</code></pre>
+            </div>
+          </div>
+        </li>
+
+        <!-- MARS -->
+        <li class="pub">
+          <a class="pub__thumb" href="https://harbinzzy.github.io/projects/mars.html" target="_blank" rel="noopener">
+            <img src="assets/papers/mars.webp" alt="MARS overview (Figure 1)" loading="lazy" />
+          </a>
+          <div class="pub__body">
+            <h3 class="pub__title">
+              <a href="https://harbinzzy.github.io/projects/mars.html" target="_blank" rel="noopener">
+                MARS: Systematic Multi-Level Acceleration for World Action Models
+              </a>
+            </h3>
+            <p class="pub__authors">
+              Zengyuan Zuo<sup>*</sup>, Yongchang Zhang<sup>*</sup>, <strong>Guangyu Zhao</strong>, Tianze Zhang, Biao Wu, Meng Fang, Yiwu Zhong<sup>✉</sup>
+            </p>
+            <p class="pub__venue">
+              <span class="venue venue--accepted">ICLR 2027</span>
+            </p>
+            <p class="pub__links">
+              <a href="https://arxiv.org/abs/2610.17141" target="_blank" rel="noopener">arXiv</a>
+              <span class="dot">·</span>
+              <a href="https://harbinzzy.github.io/projects/mars.html" target="_blank" rel="noopener">Project</a>
+              <span class="dot">·</span>
+              <a href="https://github.com/PKU-VaLuE-Lab/MARS" target="_blank" rel="noopener">Code</a>
+              <span class="dot">·</span>
+              <button type="button" class="bib-toggle" aria-expanded="false">BibTeX</button>
+            </p>
+            <div class="bib" hidden>
+              <button type="button" class="bib__copy">Copy</button>
+              <pre><code>@article{zuo2026mars,
+  title={{MARS}: Systematic Multi-Level Acceleration for World Action Models},
+  author={Zuo, Zengyuan and Zhang, Yongchang and Zhao, Guangyu and Zhang, Tianze and Wu, Biao and Fang, Meng and Zhong, Yiwu},
+  journal={arXiv preprint arXiv:2610.17141},
+  year={2026}
+}</code></pre>
+            </div>
+          </div>
+        </li>
+
+        <!-- EgoSteer -->
+        <li class="pub">
+          <a class="pub__thumb" href="https://ego-steer.github.io/#/" target="_blank" rel="noopener">
+            <img src="assets/papers/egosteer.webp" alt="EgoSteer system overview (Figure 1)" loading="lazy" />
+            <video class="pub__hover-video" src="assets/videos/egosteer.mp4" poster="assets/videos/egosteer.webp" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+          </a>
+          <div class="pub__body">
+            <h3 class="pub__title">
+              <a href="https://ego-steer.github.io/#/" target="_blank" rel="noopener">
+                EgoSteer: An Open-Source Full-Stack System Towards Steerable Dexterous Manipulation from Egocentric Videos
+              </a>
+            </h3>
+            <p class="pub__authors">
+              Yifan Zhong<sup>*</sup>, Zhang Chen<sup>*</sup>, Tianrui Guan<sup>*</sup>, Fanlian Zeng<sup>*</sup>, Ka Nam Lui, Yuyao Ye, Tingrui Zhang, Jiayi Li, Tianjia He, Wenjie Lou, Ruilin Yan, Xinhao Ji, <strong>Guangyu Zhao</strong>, Jiayuan Zhang, Wenxi Xu, Chengdong Ma, Yuanpei Chen<sup>✉</sup>, Yaodong Yang<sup>✉</sup>
+            </p>
+            <p class="pub__venue">
+              <span class="venue venue--accepted">ICLR 2027</span>
+            </p>
+            <p class="pub__links">
+              <a href="https://arxiv.org/abs/2607.09701" target="_blank" rel="noopener">arXiv</a>
+              <span class="dot">·</span>
+              <a href="https://ego-steer.github.io/#/" target="_blank" rel="noopener">Project</a>
+              <span class="dot">·</span>
+              <a href="https://github.com/ego-steer/egosteer" target="_blank" rel="noopener">Code</a>
+              <span class="dot">·</span>
+              <button type="button" class="bib-toggle" aria-expanded="false">BibTeX</button>
+            </p>
+            <div class="bib" hidden>
+              <button type="button" class="bib__copy">Copy</button>
+              <pre><code>@article{zhong2026egosteer,
+  title={EgoSteer: An Open-Source Full-Stack System Towards Steerable Dexterous Manipulation from Egocentric Videos},
+  author={Zhong, Yifan and Chen, Zhang and Guan, Tianrui and Zeng, Fanlian and Lui, Ka Nam and Ye, Yuyao and Zhang, Tingrui and Li, Jiayi and He, Tianjia and Lou, Wenjie and Yan, Ruilin and Ji, Xinhao and Zhao, Guangyu and Zhang, Jiayuan and Xu, Wenxi and Ma, Chengdong and Chen, Yuanpei and Yang, Yaodong},
+  journal={arXiv preprint arXiv:2607.09701},
+  year={2026}
+}</code></pre>
+            </div>
+          </div>
+        </li>
+
+        <!-- Mahjong Robot System -->
+        <li class="pub">
+          <a class="pub__thumb" href="https://mahjong-robot-system.github.io/" target="_blank" rel="noopener">
+            <img src="assets/papers/mahjong.webp" alt="Mahjong Robot System teaser" loading="lazy" />
+            <video class="pub__hover-video" src="assets/videos/mahjong.mp4" poster="assets/videos/mahjong.webp" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+          </a>
+          <div class="pub__body">
+            <h3 class="pub__title">
+              <a href="https://mahjong-robot-system.github.io/" target="_blank" rel="noopener">
+                System Design for Maintaining Internal State Consistency in Long-Horizon Robotic Tabletop Games
+              </a>
+            </h3>
+            <p class="pub__authors">
+              <strong>Guangyu Zhao</strong>, Ceyao Zhang, Chengdong Ma, Tao Wu, Yiyang Song, Haoxuan Ru, Yifan Zhong, Ruilin Yan, Lingfeng Li, Ruochong Li, Yu Li, Xuyuan Han, Yun Ding, Ruizhang Jiang, Xiaochuan Zhang, Yichao Li, Yuanpei Chen<sup>✉</sup>, Yaodong Yang<sup>✉</sup>, Yitao Liang<sup>✉</sup>
+            </p>
+            <p class="pub__links">
+              <a href="https://arxiv.org/abs/2603.25405" target="_blank" rel="noopener">arXiv</a>
+              <span class="dot">·</span>
+              <a href="https://mahjong-robot-system.github.io/" target="_blank" rel="noopener">Project</a>
+              <span class="dot">·</span>
+              <button type="button" class="bib-toggle" aria-expanded="false">BibTeX</button>
+            </p>
+            <div class="bib" hidden>
+              <button type="button" class="bib__copy">Copy</button>
+              <pre><code>@misc{zhao2026system,
+  title={System Design for Maintaining Internal State Consistency in Long-Horizon Robotic Tabletop Games},
+  author={Guangyu Zhao and Ceyao Zhang and Chengdong Ma and Tao Wu and Yiyang Song and Haoxuan Ru and Yifan Zhong and Ruilin Yan and Lingfeng Li and Ruochong Li and Yu Li and Xuyuan Han and Yun Ding and Ruizhang Jiang and Xiaochuan Zhang and Yichao Li and Yuanpei Chen and Yaodong Yang and Yitao Liang},
+  year={2026},
+  eprint={2603.25405},
+  archivePrefix={arXiv},
+  primaryClass={cs.RO},
+  url={https://arxiv.org/abs/2603.25405}
+}</code></pre>
+            </div>
+          </div>
+        </li>
+
+        <!-- PGT -->
+        <li class="pub">
+          <a class="pub__thumb" href="https://preference-goal-tuning.github.io/" target="_blank" rel="noopener">
+            <img src="assets/papers/pgt.webp" alt="Preference Goal Tuning teaser" loading="lazy" />
+          </a>
+          <div class="pub__body">
+            <h3 class="pub__title">
+              <a href="https://preference-goal-tuning.github.io/" target="_blank" rel="noopener">
+                Preference Goal Tuning: Post-Training as Latent Control for Frozen Policies
+              </a>
+            </h3>
+            <p class="pub__authors">
+              <strong>Guangyu Zhao<sup>*</sup></strong>, Kewei Lian<sup>*</sup>, Haoxuan Ru<sup>*</sup>, Borong Zhang<sup>*</sup>, Haowei Lin, Zhancun Mu, Haobo Fu, Qiang Fu, Shaofei Cai, Zihao Wang, Yitao Liang<sup>✉</sup>
+            </p>
+            <p class="pub__venue">
+              <span class="venue venue--accepted">ICML 2026</span>
+            </p>
+            <p class="pub__links">
+              <a href="https://arxiv.org/abs/2412.02125" target="_blank" rel="noopener">arXiv</a>
+              <span class="dot">·</span>
+              <a href="https://preference-goal-tuning.github.io/" target="_blank" rel="noopener">Project</a>
+              <span class="dot">·</span>
+              <a href="https://github.com/CraftJarvis/PGT" target="_blank" rel="noopener">Code</a>
+              <span class="dot">·</span>
+              <button type="button" class="bib-toggle" aria-expanded="false">BibTeX</button>
+            </p>
+            <div class="bib" hidden>
+              <button type="button" class="bib__copy">Copy</button>
+              <pre><code>@inproceedings{zhao2026pgt,
+  title={Preference Goal Tuning: Post-Training as Latent Control for Frozen Policies},
+  author={Guangyu Zhao and Kewei Lian and Haoxuan Ru and Borong Zhang and Haowei Lin and Zhancun Mu and Haobo Fu and Qiang Fu and Shaofei Cai and Zihao Wang and Yitao Liang},
+  booktitle={Proceedings of the 43rd International Conference on Machine Learning (ICML)},
+  year={2026}
+}</code></pre>
+            </div>
+          </div>
+        </li>
+
+        <!-- AbstainEQA -->
+        <li class="pub">
+          <a class="pub__thumb" href="https://abstaineqa.github.io/" target="_blank" rel="noopener">
+            <img src="assets/papers/abstaineqa.webp" alt="AbstainEQA teaser" loading="lazy" />
+          </a>
+          <div class="pub__body">
+            <h3 class="pub__title">
+              <a href="https://abstaineqa.github.io/" target="_blank" rel="noopener">
+                When Robots Should Say &ldquo;I Don&rsquo;t Know&rdquo;: Benchmarking Abstention in Embodied Question Answering
+              </a>
+            </h3>
+            <p class="pub__authors">
+              Tao Wu, Chuhao Zhou, <strong>Guangyu Zhao</strong>, Haozhi Cao, Yewen Pu, Jianfei Yang<sup>✉</sup>
+            </p>
+            <p class="pub__venue">
+              <span class="venue venue--accepted">CVPR 2026</span> <span class="venue venue--award">Highlight</span>
+            </p>
+            <p class="pub__links">
+              <a href="https://arxiv.org/abs/2512.04597" target="_blank" rel="noopener">arXiv</a>
+              <span class="dot">·</span>
+              <a href="https://abstaineqa.github.io/" target="_blank" rel="noopener">Project</a>
+              <span class="dot">·</span>
+              <a href="https://github.com/gibrantaowu/AbstainEQA" target="_blank" rel="noopener">Code</a>
+              <span class="dot">·</span>
+              <button type="button" class="bib-toggle" aria-expanded="false">BibTeX</button>
+            </p>
+            <div class="bib" hidden>
+              <button type="button" class="bib__copy">Copy</button>
+              <pre><code>@inproceedings{wu2026abstaineqa,
+  title={When Robots Should Say ``I Don't Know'': Benchmarking Abstention in Embodied Question Answering},
+  author={Wu, Tao and Zhou, Chuhao and Zhao, Guangyu and Cao, Haozhi and Pu, Yewen and Yang, Jianfei},
+  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year={2026}
+}</code></pre>
+            </div>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============================ TALKS ============================ -->
+    <section id="talks" class="section">
+      <h2>🎤&nbsp;&nbsp;Invited Talks &amp; Panels</h2>
+      <ul class="timeline">
+        <li>
+          <span class="timeline__date">Dec 2026</span>
+          <span class="timeline__body">
+            Panelist, <strong>Exploring the Boundaries and Evolution of Robot Autonomy</strong>,
+            <span class="timeline__where">AGIBOT WORLD Community X</span>
+          </span>
+        </li>
+        <li>
+          <span class="timeline__date">Nov 2026</span>
+          <span class="timeline__body">
+            <strong>MomentMem: Memorizing Key Moments for Robot Manipulation</strong>,
+            <span class="timeline__where">Xbotics</span>
+          </span>
+        </li>
+        <li>
+          <span class="timeline__date">Jul 2025</span>
+          <span class="timeline__body">
+            <strong>Post-training VLA Models for Long-Horizon Tasks</strong>,
+            <span class="timeline__where">NVIDIA</span>
+          </span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============================ INTERNSHIPS ============================ -->
+    <section id="experience" class="section">
+      <h2>💼&nbsp;&nbsp;Internships</h2>
+      <ol class="entry-cards">
+        <li class="entry-card">
+          <div class="entry-card__logo">
+            <img src="assets/logos/bigai.svg?v=2" alt="BIGAI logo" />
+          </div>
+          <div class="entry-card__body">
+            <p class="entry-card__date">Apr 2026 &mdash; Dec 2026</p>
+            <h3 class="entry-card__title">Beijing Institute for General Artificial Intelligence</h3>
+          </div>
+        </li>
+        <li class="entry-card">
+          <div class="entry-card__logo">
+            <img src="assets/logos/psibot.svg" alt="PsiBot logo" />
+          </div>
+          <div class="entry-card__body">
+            <p class="entry-card__date">Mar 2025 &mdash; Apr 2026</p>
+            <h3 class="entry-card__title">PKU&ndash;PsiBot Joint Lab, PsiBot</h3>
+          </div>
+        </li>
+        <li class="entry-card">
+          <div class="entry-card__logo">
+            <img src="assets/logos/tencent.svg" alt="Tencent logo" />
+          </div>
+          <div class="entry-card__body">
+            <p class="entry-card__date">Jun 2023 &mdash; Aug 2023</p>
+            <h3 class="entry-card__title">TEG, Tencent</h3>
+          </div>
+        </li>
+        <li class="entry-card">
+          <div class="entry-card__logo">
+            <img src="assets/logos/microsoft.svg" alt="Microsoft logo" />
+          </div>
+          <div class="entry-card__body">
+            <p class="entry-card__date">May 2022 &mdash; Aug 2022</p>
+            <h3 class="entry-card__title">IEG, Microsoft Research Asia</h3>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============================ AWARDS ============================ -->
+    <section id="awards" class="section">
+      <h2>🏆&nbsp;&nbsp;Awards &amp; Honors</h2>
+      <ul class="timeline">
+        <li>
+          <span class="timeline__date">2026</span>
+          <span class="timeline__body">
+            <strong>ModelScope EAI-100 Annual Top-10 Demo</strong>
+          </span>
+        </li>
+        <li>
+          <span class="timeline__date">2022</span>
+          <span class="timeline__body">
+            <strong>Comprehensive Excellence Scholarship</strong>,
+            <span class="timeline__where">Tsinghua University</span>
+          </span>
+        </li>
+        <li>
+          <span class="timeline__date">2022</span>
+          <span class="timeline__body">
+            <strong>Academic &amp; Social Service Excellence Scholarship</strong>,
+            <span class="timeline__where">Tsinghua University</span>
+          </span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============================ EDUCATION ============================ -->
+    <section id="education" class="section">
+      <h2>🏫&nbsp;&nbsp;Education</h2>
+      <ol class="entry-cards entry-cards--edu">
+        <li class="entry-card">
+          <div class="entry-card__logo">
+            <img src="assets/logos/PKU.svg" alt="Peking University logo" />
+          </div>
+          <div class="entry-card__body">
+            <p class="entry-card__date">Sep 2024 &mdash; Present</p>
+            <h3 class="entry-card__title">Ph.D., School of Intelligence Science and Technology</h3>
+            <p class="entry-card__where">Peking University</p>
+          </div>
+        </li>
+        <li class="entry-card">
+          <div class="entry-card__logo">
+            <img src="assets/logos/THU.svg" alt="Tsinghua University logo" />
+          </div>
+          <div class="entry-card__body">
+            <p class="entry-card__date">Sep 2020 &mdash; Jun 2024</p>
+            <h3 class="entry-card__title">B.E., Department of Computer Science and Technology</h3>
+            <p class="entry-card__where">Tsinghua University</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============================ FOOTER ============================ -->
+    <footer class="footer">
+      <p>&copy; <span id="year">2026</span> Guangyu Zhao.</p>
+    </footer>
+
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    (function () {
+      var root = document.documentElement;
+      var btn = document.getElementById('theme-toggle');
+      var media = window.matchMedia('(prefers-color-scheme: dark)');
+
+      function current() { return root.getAttribute('data-theme'); }
+
+      function reflect() {
+        btn.setAttribute('aria-checked', String(current() === 'dark'));
+      }
+
+      btn.addEventListener('click', function () {
+        var next = current() === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        try { localStorage.setItem('theme', next); } catch (e) {}
+        reflect();
+      });
+
+      // Follow OS changes unless the visitor has picked a theme explicitly.
+      media.addEventListener('change', function (e) {
+        var stored = null;
+        try { stored = localStorage.getItem('theme'); } catch (err) {}
+        if (stored) return;
+        root.setAttribute('data-theme', e.matches ? 'dark' : 'light');
+        reflect();
+      });
+      reflect();
+    })();
+
+    (function () {
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      function play(v) {
+        var pr = v.play();
+        if (pr) { pr.catch(function () {}); }
+      }
+
+      // ---- Showreel: play only while visible ----
+      if (!reduce) {
+        var vo = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) { play(e.target); } else { e.target.pause(); }
+          });
+        }, { threshold: 0.25 });
+        document.querySelectorAll('.reel video').forEach(function (v) { vo.observe(v); });
+      }
+
+      // ---- Publication thumbnails: figure by default, video on hover ----
+      // Only on devices with a real pointer; a tap on touch screens would
+      // otherwise start the video with no way to stop it.
+      if (!reduce && window.matchMedia('(hover: hover)').matches) {
+        document.querySelectorAll('.pub__hover-video').forEach(function (v) {
+          var row = v.closest('.pub');
+          row.addEventListener('mouseenter', function () { play(v); row.classList.add('is-playing'); });
+          row.addEventListener('mouseleave', function () { v.pause(); row.classList.remove('is-playing'); });
+        });
+      }
+
+      // ---- Sticky nav: shadow, progress bar, current section ----
+      var doc = document.documentElement;
+      var nav = document.querySelector('.topnav');
+      var bar = document.querySelector('.topnav__progress');
+      var links = Array.prototype.slice.call(document.querySelectorAll('.topnav__links a'));
+      var sections = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+
+      function onScroll() {
+        var y = window.scrollY;
+        var max = doc.scrollHeight - window.innerHeight;
+        nav.classList.toggle('is-scrolled', y > 8);
+        bar.style.transform = 'scaleX(' + (max > 0 ? Math.min(y / max, 1) : 0) + ')';
+
+        // Current section = last one whose top has passed 40% of the viewport;
+        // at the very bottom the last section wins even if it is short.
+        var current = -1;
+        if (max > 0 && y >= max - 2) {
+          current = sections.length - 1;
+        } else {
+          sections.forEach(function (sec, i) {
+            if (sec.getBoundingClientRect().top <= window.innerHeight * 0.4) { current = i; }
+          });
+        }
+        links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('resize', onScroll);
+      onScroll();
+
+      // ---- BibTeX toggle + copy ----
+      document.querySelectorAll('.bib-toggle').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var panel = btn.closest('.pub__body').querySelector('.bib');
+          panel.hidden = !panel.hidden;
+          btn.setAttribute('aria-expanded', String(!panel.hidden));
+          btn.classList.toggle('is-open', !panel.hidden);
+        });
+      });
+
+      function legacyCopy(text) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+        return ok;
+      }
+
+      document.querySelectorAll('.bib__copy').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var text = btn.parentNode.querySelector('code').textContent;
+          function flash(label) {
+            btn.textContent = label;
+            setTimeout(function () { btn.textContent = 'Copy'; }, 1500);
+          }
+          function fallback() { flash(legacyCopy(text) ? 'Copied' : 'Failed'); }
+          if (navigator.clipboard) {
+            navigator.clipboard.writeText(text).then(function () { flash('Copied'); }, fallback);
+          } else {
+            fallback();
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
